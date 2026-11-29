@@ -1,4 +1,5 @@
-# SignalGuard Simple
+AI social engineering detector.
+
 
 A beginner-friendly, rule-based classroom demo that checks a message for common social engineering warning signs. Paste a message, run the check, and see its risk label, score, and matched phrases.
 
